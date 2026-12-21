@@ -1,0 +1,10 @@
+name = "Browser Use"
+url = "https://browser-use.com"
+repo = "https://github.com/browser-use/browser-use"
+kind = "framework"
+category = "browser-and-computer-use"
+blurb = "Library that lets a model control a real browser to complete web tasks."
+pick_when = "You need an agent to work through websites without an API."
+pricing = "freemium"
+open_source = true
+self_hostable = true

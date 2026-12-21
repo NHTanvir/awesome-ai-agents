@@ -1,0 +1,9 @@
+name = "11x"
+url = "https://www.11x.ai"
+kind = "product"
+category = "sales-and-marketing"
+blurb = "Digital workers for outbound sales prospecting and phone calls."
+pick_when = "You want outbound sales work handled by an agent."
+pricing = "paid"
+open_source = false
+self_hostable = false

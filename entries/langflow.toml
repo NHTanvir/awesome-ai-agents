@@ -1,0 +1,10 @@
+name = "Langflow"
+url = "https://www.langflow.org"
+repo = "https://github.com/langflow-ai/langflow"
+kind = "platform"
+category = "general-purpose"
+blurb = "Visual editor for agent and RAG flows that you can serve as an API."
+pick_when = "You want to prototype agent flows by dragging components."
+pricing = "free"
+open_source = true
+self_hostable = true

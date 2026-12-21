@@ -1,0 +1,10 @@
+name = "Semantic Kernel"
+url = "https://learn.microsoft.com/semantic-kernel/"
+repo = "https://github.com/microsoft/semantic-kernel"
+kind = "framework"
+category = "general-purpose"
+blurb = "Microsoft SDK for adding agents and plugins to C#, Python and Java apps."
+pick_when = "Your stack is .NET or Java and you need enterprise support."
+pricing = "free"
+open_source = true
+self_hostable = true

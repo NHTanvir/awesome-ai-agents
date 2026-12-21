@@ -1,0 +1,9 @@
+name = "Dropzone AI"
+url = "https://www.dropzone.ai"
+kind = "product"
+category = "security"
+blurb = "Autonomous SOC analyst that investigates security alerts."
+pick_when = "Your security team cannot keep up with alert triage."
+pricing = "paid"
+open_source = false
+self_hostable = false

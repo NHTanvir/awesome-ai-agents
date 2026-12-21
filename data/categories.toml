@@ -1,0 +1,50 @@
+# Domain ids for products. Frameworks and platforms also pick the closest one; "general-purpose" fits most.
+[[category]]
+id = "general-purpose"
+title = "General-Purpose Agents"
+intro = "Agents that take a goal in plain language and work through many kinds of tasks."
+
+[[category]]
+id = "browser-and-computer-use"
+title = "Browser and Computer Use"
+intro = "Agents that drive a web browser or a desktop: click, type, read the screen."
+
+[[category]]
+id = "research"
+title = "Research"
+intro = "Agents that search, read many sources and write a cited report."
+
+[[category]]
+id = "data-and-analytics"
+title = "Data and Analytics"
+intro = "Agents that query, clean, chart and explain data."
+
+[[category]]
+id = "customer-support"
+title = "Customer Support"
+intro = "Agents that answer and resolve customer tickets, chats and emails."
+
+[[category]]
+id = "sales-and-marketing"
+title = "Sales and Marketing"
+intro = "Agents that research prospects, write outreach and run campaigns."
+
+[[category]]
+id = "operations-and-it"
+title = "Operations and IT"
+intro = "Agents for back-office work, IT tickets and internal workflows."
+
+[[category]]
+id = "security"
+title = "Security"
+intro = "Agents that triage alerts, investigate incidents or test systems."
+
+[[category]]
+id = "personal-productivity"
+title = "Personal Productivity"
+intro = "Agents that handle email, calendars, notes and errands for one person."
+
+[[category]]
+id = "voice"
+title = "Voice"
+intro = "Agents that talk on the phone or in real time by voice."

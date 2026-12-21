@@ -1,0 +1,9 @@
+name = "Retell AI"
+url = "https://www.retellai.com"
+kind = "platform"
+category = "voice"
+blurb = "Platform for building and deploying phone call agents."
+pick_when = "You want hosted call-center voice agents."
+pricing = "paid"
+open_source = false
+self_hostable = false

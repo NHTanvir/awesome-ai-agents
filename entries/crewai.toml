@@ -1,0 +1,10 @@
+name = "CrewAI"
+url = "https://crewai.com"
+repo = "https://github.com/crewAIInc/crewAI"
+kind = "framework"
+category = "general-purpose"
+blurb = "Python framework for teams of role-based agents that hand tasks to each other."
+pick_when = "You think of the job as several roles working together."
+pricing = "freemium"
+open_source = true
+self_hostable = true

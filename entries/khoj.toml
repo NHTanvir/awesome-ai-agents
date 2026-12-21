@@ -1,0 +1,10 @@
+name = "Khoj"
+url = "https://khoj.dev"
+repo = "https://github.com/khoj-ai/khoj"
+kind = "product"
+category = "personal-productivity"
+blurb = "Personal research assistant over your notes and the web, with scheduled tasks."
+pick_when = "You want a self-hosted assistant for your own documents."
+pricing = "freemium"
+open_source = true
+self_hostable = true

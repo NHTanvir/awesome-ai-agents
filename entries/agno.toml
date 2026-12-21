@@ -1,0 +1,10 @@
+name = "Agno"
+url = "https://docs.agno.com"
+repo = "https://github.com/agno-agi/agno"
+kind = "framework"
+category = "general-purpose"
+blurb = "Python framework and runtime for agents with memory, knowledge and multi-agent teams."
+pick_when = "You want one package for agents plus a runtime to serve them."
+pricing = "freemium"
+open_source = true
+self_hostable = true

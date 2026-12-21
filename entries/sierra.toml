@@ -1,0 +1,9 @@
+name = "Sierra"
+url = "https://sierra.ai"
+kind = "product"
+category = "customer-support"
+blurb = "Platform for branded customer experience agents for large companies."
+pick_when = "You want a managed customer-facing agent for a big brand."
+pricing = "paid"
+open_source = false
+self_hostable = false

@@ -1,0 +1,10 @@
+name = "Nanobrowser"
+url = "https://nanobrowser.ai"
+repo = "https://github.com/nanobrowser/nanobrowser"
+kind = "product"
+category = "browser-and-computer-use"
+blurb = "Chrome extension that runs multi-agent web tasks with your own model keys."
+pick_when = "You want a browser agent inside your own Chrome profile."
+pricing = "free"
+open_source = true
+self_hostable = true

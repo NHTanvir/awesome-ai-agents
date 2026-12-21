@@ -1,0 +1,9 @@
+name = "Julius AI"
+url = "https://julius.ai"
+kind = "product"
+category = "data-and-analytics"
+blurb = "Analyzes spreadsheets and databases from plain questions and makes charts."
+pick_when = "You want analysis and charts without writing code."
+pricing = "freemium"
+open_source = false
+self_hostable = false

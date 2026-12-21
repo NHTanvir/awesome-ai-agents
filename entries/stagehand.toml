@@ -1,0 +1,10 @@
+name = "Stagehand"
+url = "https://stagehand.dev"
+repo = "https://github.com/browserbase/stagehand"
+kind = "framework"
+category = "browser-and-computer-use"
+blurb = "Browser automation SDK that mixes plain code with natural-language actions."
+pick_when = "You want scripted browser automation that survives page changes."
+pricing = "free"
+open_source = true
+self_hostable = true

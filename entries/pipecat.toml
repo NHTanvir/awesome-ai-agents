@@ -1,0 +1,10 @@
+name = "Pipecat"
+url = "https://pipecat.ai"
+repo = "https://github.com/pipecat-ai/pipecat"
+kind = "framework"
+category = "voice"
+blurb = "Python framework for voice and multimodal conversational agents as pipelines."
+pick_when = "You want to swap speech, model and transport vendors freely."
+pricing = "free"
+open_source = true
+self_hostable = true

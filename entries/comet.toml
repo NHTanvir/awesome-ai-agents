@@ -1,0 +1,9 @@
+name = "Comet"
+url = "https://www.perplexity.ai/comet"
+kind = "product"
+category = "browser-and-computer-use"
+blurb = "Perplexity's web browser with a built-in assistant that acts on pages."
+pick_when = "You want an agent built into your everyday browser."
+pricing = "freemium"
+open_source = false
+self_hostable = false

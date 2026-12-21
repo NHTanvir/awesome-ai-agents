@@ -1,0 +1,9 @@
+name = "Manus"
+url = "https://manus.im"
+kind = "product"
+category = "general-purpose"
+blurb = "General agent that plans and runs long tasks in its own cloud computer."
+pick_when = "You want to hand off a multi-step task and get files back."
+pricing = "freemium"
+open_source = false
+self_hostable = false

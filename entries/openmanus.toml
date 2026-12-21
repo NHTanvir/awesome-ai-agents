@@ -1,0 +1,10 @@
+name = "OpenManus"
+url = "https://github.com/FoundationAgents/OpenManus"
+repo = "https://github.com/FoundationAgents/OpenManus"
+kind = "product"
+category = "general-purpose"
+blurb = "Open-source general agent that plans and uses browser, code and file tools."
+pick_when = "You want a Manus-style agent on your own machine."
+pricing = "free"
+open_source = true
+self_hostable = true

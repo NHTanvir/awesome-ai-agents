@@ -1,0 +1,10 @@
+name = "Letta"
+url = "https://docs.letta.com/"
+repo = "https://github.com/letta-ai/letta"
+kind = "framework"
+category = "personal-productivity"
+blurb = "Server and SDK for stateful agents with long-term memory that they edit themselves."
+pick_when = "Your agent must remember users across many sessions."
+pricing = "freemium"
+open_source = true
+self_hostable = true

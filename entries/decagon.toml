@@ -1,0 +1,9 @@
+name = "Decagon"
+url = "https://decagon.ai"
+kind = "product"
+category = "customer-support"
+blurb = "Enterprise customer support agents for chat, email and voice."
+pick_when = "You run large-scale enterprise support."
+pricing = "paid"
+open_source = false
+self_hostable = false

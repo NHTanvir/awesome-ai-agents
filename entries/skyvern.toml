@@ -1,0 +1,10 @@
+name = "Skyvern"
+url = "https://www.skyvern.com"
+repo = "https://github.com/Skyvern-AI/skyvern"
+kind = "product"
+category = "browser-and-computer-use"
+blurb = "Automates browser workflows such as forms and downloads using vision and a model."
+pick_when = "You need to automate forms on many different websites."
+pricing = "freemium"
+open_source = true
+self_hostable = true

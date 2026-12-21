@@ -1,0 +1,10 @@
+name = "OpenAI Agents SDK"
+url = "https://openai.github.io/openai-agents-python/"
+repo = "https://github.com/openai/openai-agents-python"
+kind = "framework"
+category = "general-purpose"
+blurb = "Lightweight Python SDK for agents with tools, handoffs, guardrails and tracing."
+pick_when = "You want a small API and already use OpenAI models."
+pricing = "free"
+open_source = true
+self_hostable = true

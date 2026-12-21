@@ -1,0 +1,10 @@
+name = "Dify"
+url = "https://dify.ai"
+repo = "https://github.com/langgenius/dify"
+kind = "platform"
+category = "general-purpose"
+blurb = "Visual platform for building agents, workflows and RAG apps with a built-in API."
+pick_when = "You want a self-hosted visual builder with knowledge bases."
+pricing = "freemium"
+open_source = true
+self_hostable = true

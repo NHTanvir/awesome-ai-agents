@@ -1,0 +1,10 @@
+name = "LiveKit Agents"
+url = "https://docs.livekit.io/agents"
+repo = "https://github.com/livekit/agents"
+kind = "framework"
+category = "voice"
+blurb = "Framework for real-time voice and video agents over WebRTC and phone calls."
+pick_when = "You need low-latency voice agents you can host yourself."
+pricing = "freemium"
+open_source = true
+self_hostable = true

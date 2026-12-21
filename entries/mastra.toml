@@ -1,0 +1,10 @@
+name = "Mastra"
+url = "https://mastra.ai"
+repo = "https://github.com/mastra-ai/mastra"
+kind = "framework"
+category = "general-purpose"
+blurb = "TypeScript framework for agents, workflows, memory and evals."
+pick_when = "You build in TypeScript and want agents and workflows in one library."
+pricing = "freemium"
+open_source = true
+self_hostable = true

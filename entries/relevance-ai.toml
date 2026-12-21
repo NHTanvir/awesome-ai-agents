@@ -1,0 +1,9 @@
+name = "Relevance AI"
+url = "https://relevanceai.com"
+kind = "platform"
+category = "sales-and-marketing"
+blurb = "No-code platform for building teams of AI agents for sales and operations."
+pick_when = "You want business agents without writing code."
+pricing = "freemium"
+open_source = false
+self_hostable = false

@@ -1,0 +1,10 @@
+name = "GPT Researcher"
+url = "https://gptr.dev"
+repo = "https://github.com/assafelovic/gpt-researcher"
+kind = "product"
+category = "research"
+blurb = "Researches a question across many web sources and writes a cited report."
+pick_when = "You want deep research reports you can self-host."
+pricing = "free"
+open_source = true
+self_hostable = true

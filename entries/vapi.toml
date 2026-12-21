@@ -1,0 +1,9 @@
+name = "Vapi"
+url = "https://vapi.ai"
+kind = "platform"
+category = "voice"
+blurb = "Developer platform for voice agents that answer and make phone calls."
+pick_when = "You need phone voice agents through an API."
+pricing = "paid"
+open_source = false
+self_hostable = false

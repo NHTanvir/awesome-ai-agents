@@ -1,0 +1,10 @@
+name = "smolagents"
+url = "https://huggingface.co/docs/smolagents"
+repo = "https://github.com/huggingface/smolagents"
+kind = "framework"
+category = "general-purpose"
+blurb = "Small library for agents that write and run Python code as their actions."
+pick_when = "You want a minimal code-acting agent that works with open models."
+pricing = "free"
+open_source = true
+self_hostable = true

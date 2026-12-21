@@ -1,0 +1,10 @@
+name = "CAMEL"
+url = "https://docs.camel-ai.org/"
+repo = "https://github.com/camel-ai/camel"
+kind = "framework"
+category = "research"
+blurb = "Framework for multi-agent role-play, simulations and synthetic data."
+pick_when = "You study agent societies or generate data with many agents."
+pricing = "free"
+open_source = true
+self_hostable = true

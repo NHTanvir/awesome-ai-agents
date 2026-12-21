@@ -1,0 +1,9 @@
+name = "Fin"
+url = "https://fin.ai"
+kind = "product"
+category = "customer-support"
+blurb = "Intercom's customer service agent that resolves questions across channels."
+pick_when = "You need a support agent that plugs into an existing help desk."
+pricing = "paid"
+open_source = false
+self_hostable = false

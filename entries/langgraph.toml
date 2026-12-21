@@ -1,0 +1,10 @@
+name = "LangGraph"
+url = "https://github.com/langchain-ai/langgraph"
+repo = "https://github.com/langchain-ai/langgraph"
+kind = "framework"
+category = "general-purpose"
+blurb = "Builds stateful agents as graphs with checkpoints, human review steps and streaming."
+pick_when = "You need explicit control over each step and want to pause and resume runs."
+pricing = "free"
+open_source = true
+self_hostable = true

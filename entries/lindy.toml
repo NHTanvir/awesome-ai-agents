@@ -1,0 +1,9 @@
+name = "Lindy"
+url = "https://www.lindy.ai"
+kind = "product"
+category = "personal-productivity"
+blurb = "Assistant agents that handle email, meetings and scheduling."
+pick_when = "You want an agent to triage your inbox and calendar."
+pricing = "freemium"
+open_source = false
+self_hostable = false

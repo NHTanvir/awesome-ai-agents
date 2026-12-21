@@ -1,0 +1,10 @@
+name = "Claude Agent SDK"
+url = "https://github.com/anthropics/claude-agent-sdk-python"
+repo = "https://github.com/anthropics/claude-agent-sdk-python"
+kind = "framework"
+category = "general-purpose"
+blurb = "Python SDK that runs the agent loop behind Claude Code with your own tools."
+pick_when = "You want Claude's tool loop, file access and permissions in your own app."
+pricing = "free"
+open_source = true
+self_hostable = true

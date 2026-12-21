@@ -1,0 +1,10 @@
+name = "Pydantic AI"
+url = "https://pydantic.dev/pydantic-ai"
+repo = "https://github.com/pydantic/pydantic-ai"
+kind = "framework"
+category = "general-purpose"
+blurb = "Type-safe Python agent framework with validated structured output and dependency injection."
+pick_when = "You want typed inputs and outputs and already use Pydantic."
+pricing = "free"
+open_source = true
+self_hostable = true

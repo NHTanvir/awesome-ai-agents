@@ -1,0 +1,10 @@
+name = "Microsoft Agent Framework"
+url = "https://github.com/microsoft/agent-framework"
+repo = "https://github.com/microsoft/agent-framework"
+kind = "framework"
+category = "general-purpose"
+blurb = "Microsoft's framework for single and multi-agent workflows in Python and .NET."
+pick_when = "You want the successor to AutoGen and Semantic Kernel agents."
+pricing = "free"
+open_source = true
+self_hostable = true
