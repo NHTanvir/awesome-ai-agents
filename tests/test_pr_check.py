@@ -3,8 +3,9 @@ from __future__ import annotations
 import subprocess
 from pathlib import Path
 
+import pytest
 from conftest import entry, write_entry
-from pr_check import check_pr, code_changed, main
+from pr_check import changed_files, check_pr, code_changed, main
 
 
 def test_valid_one_file_pr_passes(repo: Path) -> None:
@@ -96,3 +97,22 @@ def test_main_reads_git_diff_against_base(repo: Path, tmp_path: Path) -> None:
     _git(repo, "rm", "-q", "README.md")
     _git(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "fix")
     assert main(["--base", "develop"], repo) == 0
+
+
+@pytest.mark.parametrize(
+    "path",
+    ["entries/foo.yaml", "entries/Foo.TOML", "entries/sub/foo.toml", "entries/caf\u00e9.toml"],
+)
+def test_misplaced_entry_file_fails(repo: Path, path: str) -> None:
+    _git(repo, "init", "-q", "-b", "develop")
+    _git(repo, "add", ".")
+    _git(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "base")
+    _git(repo, "checkout", "-qb", "pr")
+    (repo / path).parent.mkdir(exist_ok=True)
+    (repo / path).write_text("junk = 1\n", encoding="utf-8")
+    _git(repo, "add", ".")
+    _git(repo, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "pr")
+    changes = changed_files("develop", repo)
+    assert changes == [("A", path)]
+    assert any(p.startswith(f"{path} is not a valid entry file") for p in check_pr(changes, repo))
+    assert check_pr([("D", path)], repo) == []

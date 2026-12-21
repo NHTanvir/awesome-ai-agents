@@ -9,6 +9,7 @@ Set GITHUB_TOKEN to raise the API limit.
 
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import sys
@@ -54,6 +55,9 @@ def http_fetch(url: str, method: str) -> tuple[int, dict[str, Any]]:
     except urllib.error.URLError as exc:
         if isinstance(exc.reason, TimeoutError):
             return TIMEOUT, {}
+        return UNREACHABLE, {}
+    except (http.client.HTTPException, OSError):
+        # Raised while reading the response, for example when the server closes the connection.
         return UNREACHABLE, {}
 
 

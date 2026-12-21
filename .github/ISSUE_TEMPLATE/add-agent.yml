@@ -1,0 +1,66 @@
+name: Add agent
+description: Suggest an AI agent product, framework or platform (if you cannot open a PR)
+title: "Add: "
+labels: [add-agent]
+body:
+  - type: markdown
+    attributes:
+      value: Read docs/what-counts-as-an-agent.md first. Coding agents go to awesome-ai-dev-tools.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Homepage URL
+      description: The product's own site. No shorteners, directories or tracking parameters.
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository (if public)
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [product, framework, platform]
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [general-purpose, browser-and-computer-use, research, data-and-analytics, customer-support, sales-and-marketing, operations-and-it, security, personal-productivity, voice]
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: input
+    id: pick_when
+    attributes:
+      label: When to pick it (starts with "You")
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options: [free, freemium, paid]
+    validations:
+      required: true
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Properties
+      options:
+        - label: Open source (GitHub detects a license)
+        - label: Self-hostable
+        - label: I maintain this product

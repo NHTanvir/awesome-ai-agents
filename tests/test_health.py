@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import socket
+import threading
 from datetime import date
 from pathlib import Path
 from typing import Any
@@ -15,6 +17,7 @@ from health import (
     check_all,
     check_github,
     check_site,
+    http_fetch,
     main,
 )
 
@@ -71,6 +74,21 @@ def test_site_states() -> None:
     assert check_site("https://x.test", lambda u, m: (404, {}))["state"] == "failed"
     gone = check_site("https://x.test", lambda u, m: (UNREACHABLE, {}))
     assert gone == {"state": "failed", "note": "could not connect"}
+
+
+def test_dropped_connection_is_unreachable_not_a_crash() -> None:
+    with socket.create_server(("127.0.0.1", 0)) as server:
+
+        def drop() -> None:
+            connection, _ = server.accept()
+            connection.recv(4096)
+            connection.close()
+
+        thread = threading.Thread(target=drop, daemon=True)
+        thread.start()
+        url = f"http://127.0.0.1:{server.getsockname()[1]}/"
+        assert http_fetch(url, "HEAD") == (UNREACHABLE, {})
+        thread.join(timeout=5)
 
 
 def test_site_retries_with_get_after_head_refused() -> None:
