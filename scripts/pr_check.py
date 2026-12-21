@@ -12,7 +12,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from common import ROOT, is_generated
+from common import ROOT, SLUG, is_generated
 from validate import validate
 
 CODE_PATHS = ("scripts/", "tests/", ".github/", "data/", "pyproject.toml", "uv.lock")
@@ -21,18 +21,23 @@ CODE_PATHS = ("scripts/", "tests/", ".github/", "data/", "pyproject.toml", "uv.l
 def changed_files(base: str, root: Path = ROOT) -> list[tuple[str, str]]:
     """(status letter, path) for each file the PR changes compared with the merge base."""
     out = subprocess.run(
-        ["git", "diff", "--name-status", "--no-renames", f"{base}...HEAD"],
+        ["git", "diff", "--name-status", "--no-renames", "-z", f"{base}...HEAD"],
         cwd=root,
         check=True,
         capture_output=True,
-        text=True,
+        encoding="utf-8",
     ).stdout
-    rows = [line.split("\t", 1) for line in out.splitlines() if line.strip()]
-    return [(status[0], path) for status, path in rows]
+    fields = out.split("\0")[:-1]
+    return [(status[0], path) for status, path in zip(fields[::2], fields[1::2], strict=True)]
 
 
 def is_entry(path: str) -> bool:
     return path.startswith("entries/") and path.endswith(".toml") and path.count("/") == 1
+
+
+def is_misplaced(path: str) -> bool:
+    """A file under entries/ that is not entries/<slug>.toml, so it would never be rendered."""
+    return path.startswith("entries/") and not (is_entry(path) and SLUG.match(Path(path).stem))
 
 
 def code_changed(changes: list[tuple[str, str]]) -> bool:
@@ -41,7 +46,12 @@ def code_changed(changes: list[tuple[str, str]]) -> bool:
 
 def check_pr(changes: list[tuple[str, str]], root: Path = ROOT) -> list[str]:
     problems = []
-    for _, path in changes:
+    for status, path in changes:
+        if status != "D" and is_misplaced(path):
+            problems.append(
+                f"{path} is not a valid entry file; name it entries/<slug>.toml, with only "
+                "lowercase letters, digits and hyphens in the slug"
+            )
         if is_generated(path):
             problems.append(
                 f"{path} is generated after merge; revert your change to it and add or edit "
