@@ -125,6 +125,7 @@ Hosted or self-hosted platforms for building, running and managing agents.
 - [n8n](https://n8n.io) - Workflow automation platform with AI agent nodes and hundreds of integrations. Pick it when your agent must act across many business apps. closed source, self-hostable, freemium.
 - [Relevance AI](https://relevanceai.com) - No-code platform for building teams of AI agents for sales and operations. Pick it when you want business agents without writing code. closed source, freemium.
 - [Retell AI](https://www.retellai.com) - Platform for building and deploying phone call agents. Pick it when you want hosted call-center voice agents. closed source, paid.
+- [MartLLM](https://martllm.com) - Multi-model API and MCP server for image, video, music and speech; `quote` prices the next request first. closed source, paid.
 - [Vapi](https://vapi.ai) - Developer platform for voice agents that answer and make phone calls. Pick it when you need phone voice agents through an API. closed source, paid.
 
 ## For AI Agents
