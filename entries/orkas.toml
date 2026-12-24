@@ -1,0 +1,10 @@
+name = "Orkas"
+url = "https://orkas.ai/"
+repo = "https://github.com/Orkas-AI/Orkas"
+kind = "product"
+category = "general-purpose"
+blurb = "A desktop agent team that turns project goals and files into research, briefings, and editable documents."
+pick_when = "You want a lead agent to coordinate specialists on a project and keep the workspace on your computer."
+pricing = "freemium"
+open_source = true
+self_hostable = true
