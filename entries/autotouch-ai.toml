@@ -1,0 +1,9 @@
+name = "Autotouch AI"
+url = "https://www.autotouch.ai"
+kind = "product"
+category = "sales-and-marketing"
+blurb = "AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval."
+pick_when = "You want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out."
+pricing = "paid"
+open_source = false
+self_hostable = false
