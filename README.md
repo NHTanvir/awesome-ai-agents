@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**39 agents.** Links last checked on 2026-12-21.
+**41 agents.** Links last checked on 2026-12-21.
 
 ## Contents
 
@@ -42,6 +42,7 @@ Agents that take a goal in plain language and work through many kinds of tasks.
 
 - [Manus](https://manus.im) - General agent that plans and runs long tasks in its own cloud computer. Pick it when you want to hand off a multi-step task and get files back. closed source, freemium.
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans and uses browser, code and file tools. Pick it when you want a Manus-style agent on your own machine. MIT, self-hostable, free.
+- [Orkas](https://orkas.ai/) - A desktop agent team that turns project goals and files into research, briefings, and editable documents. Pick it when you want a lead agent to coordinate specialists on a project and keep the workspace on your computer. open source, self-hostable, freemium.
 
 ## Browser and Computer Use
 
@@ -76,6 +77,7 @@ Agents that answer and resolve customer tickets, chats and emails.
 Agents that research prospects, write outreach and run campaigns.
 
 - [11x](https://www.11x.ai) - Digital workers for outbound sales prospecting and phone calls. Pick it when you want outbound sales work handled by an agent. closed source, paid.
+- [Autotouch AI](https://www.autotouch.ai) - AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval. Pick it when you want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out. closed source, paid.
 
 ## Security
 

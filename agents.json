@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 39,
+  "count": 41,
   "agents": [
     {
       "slug": "11x",
@@ -49,6 +49,22 @@
       "health": "ok",
       "blurb": "Python framework and runtime for agents with memory, knowledge and multi-agent teams.",
       "pick_when": "You want one package for agents plus a runtime to serve them."
+    },
+    {
+      "slug": "autotouch-ai",
+      "name": "Autotouch AI",
+      "url": "https://www.autotouch.ai",
+      "repo": null,
+      "kind": "product",
+      "category": "sales-and-marketing",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval.",
+      "pick_when": "You want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out."
     },
     {
       "slug": "browser-use",
@@ -449,6 +465,22 @@
       "health": "ok",
       "blurb": "Open-source general agent that plans and uses browser, code and file tools.",
       "pick_when": "You want a Manus-style agent on your own machine."
+    },
+    {
+      "slug": "orkas",
+      "name": "Orkas",
+      "url": "https://orkas.ai/",
+      "repo": "https://github.com/Orkas-AI/Orkas",
+      "kind": "product",
+      "category": "general-purpose",
+      "open_source": true,
+      "license": null,
+      "self_hostable": true,
+      "pricing": "freemium",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "A desktop agent team that turns project goals and files into research, briefings, and editable documents.",
+      "pick_when": "You want a lead agent to coordinate specialists on a project and keep the workspace on your computer."
     },
     {
       "slug": "pentestgpt",
