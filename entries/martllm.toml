@@ -1,0 +1,9 @@
+name = "MartLLM"
+url = "https://martllm.com"
+kind = "platform"
+category = "general-purpose"
+blurb = "Hosted MCP server giving an agent one key, live per-unit prices and a max_cost cap across hundreds of media models."
+pick_when = "You want an agent to generate image, video, speech or music on one prepaid balance with a spend cap per call."
+pricing = "paid"
+open_source = false
+self_hostable = false
