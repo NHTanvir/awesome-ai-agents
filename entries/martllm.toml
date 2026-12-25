@@ -1,0 +1,9 @@
+name = "MartLLM"
+url = "https://martllm.com"
+kind = "platform"
+category = "general-purpose"
+blurb = "One OpenAI- and Anthropic-compatible endpoint for hundreds of chat, image, video, music and speech models, priced per unit with a max_cost cap per request."
+pick_when = "You want one key and one prepaid balance across media types, with the cheapest live price and a spend cap visible before each call."
+pricing = "paid"
+open_source = false
+self_hostable = false
