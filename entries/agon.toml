@@ -1,0 +1,10 @@
+name = "Agon"
+url = "https://github.com/AutoResearch-Factory/Agon"
+repo = "https://github.com/AutoResearch-Factory/Agon"
+kind = "product"
+category = "research"
+blurb = "Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments."
+pick_when = "You want an autonomous research loop across multiple fields using reusable Claude Code prompts."
+pricing = "free"
+open_source = true
+self_hostable = true
