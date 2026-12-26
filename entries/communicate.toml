@@ -1,0 +1,9 @@
+name = "Communicate"
+url = "https://communicate.so"
+kind = "product"
+category = "customer-support"
+blurb = "AI support agent that answers customer questions from your own docs."
+pick_when = "You want customer questions answered from your documentation."
+pricing = "paid"
+open_source = false
+self_hostable = false
