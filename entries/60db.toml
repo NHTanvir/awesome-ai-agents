@@ -1,0 +1,9 @@
+name = "60db"
+url = "https://60db.ai"
+kind = "platform"
+category = "voice"
+blurb = "Voice AI platform with a voice agents API, text to speech and speech to text on its own models."
+pick_when = "You want to build phone voice agents on one API for speech and calls."
+pricing = "freemium"
+open_source = false
+self_hostable = false
