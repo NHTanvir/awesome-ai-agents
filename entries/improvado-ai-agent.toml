@@ -1,0 +1,9 @@
+name = "Improvado AI Agent"
+url = "https://improvado.io/products/ai-agent"
+kind = "product"
+category = "data-and-analytics"
+blurb = "Analyzes connected marketing data, compares campaign results, and turns findings into charts and reports."
+pick_when = "You want to investigate a change in campaign spend or results across several connected ad and analytics sources."
+pricing = "paid"
+open_source = false
+self_hostable = false
