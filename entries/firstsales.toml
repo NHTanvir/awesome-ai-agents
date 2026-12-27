@@ -1,0 +1,9 @@
+name = "FirstSales"
+url = "https://firstsales.io"
+kind = "product"
+category = "sales-and-marketing"
+blurb = "AI SDR for cold email that researches each lead, then writes and sends a personal email."
+pick_when = "You want an agent to research leads and send cold email from unlimited mailboxes with warm-up."
+pricing = "paid"
+open_source = false
+self_hostable = false
