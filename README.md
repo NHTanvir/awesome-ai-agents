@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**41 agents.** Links last checked on 2026-12-21.
+**46 agents.** Links last checked on 2026-12-21.
 
 ## Contents
 
@@ -56,18 +56,21 @@ Agents that drive a web browser or a desktop: click, type, read the screen.
 
 Agents that search, read many sources and write a cited report.
 
+- [Agon](https://github.com/AutoResearch-Factory/Agon) - Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments. Pick it when you want an autonomous research loop across multiple fields using reusable Claude Code prompts. open source, self-hostable, free.
 - [GPT Researcher](https://gptr.dev) - Researches a question across many web sources and writes a cited report. Pick it when you want deep research reports you can self-host. Apache-2.0, self-hostable, free.
 
 ## Data and Analytics
 
 Agents that query, clean, chart and explain data.
 
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Analyzes connected marketing data, compares campaign results, and turns findings into charts and reports. Pick it when you want to investigate a change in campaign spend or results across several connected ad and analytics sources. closed source, paid.
 - [Julius AI](https://julius.ai) - Analyzes spreadsheets and databases from plain questions and makes charts. Pick it when you want analysis and charts without writing code. closed source, freemium.
 
 ## Customer Support
 
 Agents that answer and resolve customer tickets, chats and emails.
 
+- [Communicate](https://communicate.so) - AI support agent that answers customer questions from your own docs. Pick it when you want customer questions answered from your documentation. closed source, paid.
 - [Decagon](https://decagon.ai) - Enterprise customer support agents for chat, email and voice. Pick it when you run large-scale enterprise support. closed source, paid.
 - [Fin](https://fin.ai) - Intercom's customer service agent that resolves questions across channels. Pick it when you need a support agent that plugs into an existing help desk. closed source, paid.
 - [Sierra](https://sierra.ai) - Platform for branded customer experience agents for large companies. Pick it when you want a managed customer-facing agent for a big brand. closed source, paid.
@@ -78,6 +81,7 @@ Agents that research prospects, write outreach and run campaigns.
 
 - [11x](https://www.11x.ai) - Digital workers for outbound sales prospecting and phone calls. Pick it when you want outbound sales work handled by an agent. closed source, paid.
 - [Autotouch AI](https://www.autotouch.ai) - AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval. Pick it when you want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out. closed source, paid.
+- [FirstSales](https://firstsales.io) - AI SDR for cold email that researches each lead, then writes and sends a personal email. Pick it when you want an agent to research leads and send cold email from unlimited mailboxes with warm-up. closed source, paid.
 
 ## Security
 
@@ -120,6 +124,7 @@ Libraries and SDKs for building your own agents.
 
 Hosted or self-hosted platforms for building, running and managing agents.
 
+- [60db](https://60db.ai) - Voice AI platform with a voice agents API, text to speech and speech to text on its own models. Pick it when you want to build phone voice agents on one API for speech and calls. closed source, freemium.
 - [Dify](https://dify.ai) - Visual platform for building agents, workflows and RAG apps with a built-in API. Pick it when you want a self-hosted visual builder with knowledge bases. custom license, self-hostable, freemium.
 - [Langflow](https://www.langflow.org) - Visual editor for agent and RAG flows that you can serve as an API. Pick it when you want to prototype agent flows by dragging components. MIT, self-hostable, free.
 - [n8n](https://n8n.io) - Workflow automation platform with AI agent nodes and hundreds of integrations. Pick it when your agent must act across many business apps. closed source, self-hostable, freemium.

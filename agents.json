@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 41,
+  "count": 46,
   "agents": [
     {
       "slug": "11x",
@@ -17,6 +17,22 @@
       "health": "ok",
       "blurb": "Digital workers for outbound sales prospecting and phone calls.",
       "pick_when": "You want outbound sales work handled by an agent."
+    },
+    {
+      "slug": "60db",
+      "name": "60db",
+      "url": "https://60db.ai",
+      "repo": null,
+      "kind": "platform",
+      "category": "voice",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "freemium",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Voice AI platform with a voice agents API, text to speech and speech to text on its own models.",
+      "pick_when": "You want to build phone voice agents on one API for speech and calls."
     },
     {
       "slug": "agent-development-kit",
@@ -49,6 +65,22 @@
       "health": "ok",
       "blurb": "Python framework and runtime for agents with memory, knowledge and multi-agent teams.",
       "pick_when": "You want one package for agents plus a runtime to serve them."
+    },
+    {
+      "slug": "agon",
+      "name": "Agon",
+      "url": "https://github.com/AutoResearch-Factory/Agon",
+      "repo": "https://github.com/AutoResearch-Factory/Agon",
+      "kind": "product",
+      "category": "research",
+      "open_source": true,
+      "license": null,
+      "self_hostable": true,
+      "pricing": "free",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments.",
+      "pick_when": "You want an autonomous research loop across multiple fields using reusable Claude Code prompts."
     },
     {
       "slug": "autotouch-ai",
@@ -131,6 +163,22 @@
       "pick_when": "You want an agent built into your everyday browser."
     },
     {
+      "slug": "communicate",
+      "name": "Communicate",
+      "url": "https://communicate.so",
+      "repo": null,
+      "kind": "product",
+      "category": "customer-support",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "AI support agent that answers customer questions from your own docs.",
+      "pick_when": "You want customer questions answered from your documentation."
+    },
+    {
       "slug": "crewai",
       "name": "CrewAI",
       "url": "https://crewai.com",
@@ -211,6 +259,22 @@
       "pick_when": "You need a support agent that plugs into an existing help desk."
     },
     {
+      "slug": "firstsales",
+      "name": "FirstSales",
+      "url": "https://firstsales.io",
+      "repo": null,
+      "kind": "product",
+      "category": "sales-and-marketing",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "AI SDR for cold email that researches each lead, then writes and sends a personal email.",
+      "pick_when": "You want an agent to research leads and send cold email from unlimited mailboxes with warm-up."
+    },
+    {
       "slug": "gpt-researcher",
       "name": "GPT Researcher",
       "url": "https://gptr.dev",
@@ -225,6 +289,22 @@
       "health": "ok",
       "blurb": "Researches a question across many web sources and writes a cited report.",
       "pick_when": "You want deep research reports you can self-host."
+    },
+    {
+      "slug": "improvado-ai-agent",
+      "name": "Improvado AI Agent",
+      "url": "https://improvado.io/products/ai-agent",
+      "repo": null,
+      "kind": "product",
+      "category": "data-and-analytics",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Analyzes connected marketing data, compares campaign results, and turns findings into charts and reports.",
+      "pick_when": "You want to investigate a change in campaign spend or results across several connected ad and analytics sources."
     },
     {
       "slug": "julius-ai",
