@@ -1,0 +1,9 @@
+name = "Sofia"
+url = "https://www.sofia-post.com/en"
+kind = "product"
+category = "sales-and-marketing"
+blurb = "Turns photos into network-specific social posts, schedules them after approval and reports how they performed."
+pick_when = "You want to send a product photo over WhatsApp, review the caption and schedule it in the same conversation."
+pricing = "freemium"
+open_source = false
+self_hostable = false
