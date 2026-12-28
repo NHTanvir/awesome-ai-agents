@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "count": 47,
   "agents": [
     {
@@ -30,7 +30,7 @@
       "self_hostable": false,
       "pricing": "freemium",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Voice AI platform with a voice agents API, text to speech and speech to text on its own models.",
       "pick_when": "You want to build phone voice agents on one API for speech and calls."
     },
@@ -74,11 +74,11 @@
       "kind": "product",
       "category": "research",
       "open_source": true,
-      "license": null,
+      "license": "MIT",
       "self_hostable": true,
       "pricing": "free",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments.",
       "pick_when": "You want an autonomous research loop across multiple fields using reusable Claude Code prompts."
     },
@@ -94,7 +94,7 @@
       "self_hostable": false,
       "pricing": "paid",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval.",
       "pick_when": "You want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out."
     },
@@ -174,7 +174,7 @@
       "self_hostable": false,
       "pricing": "paid",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "AI support agent that answers customer questions from your own docs.",
       "pick_when": "You want customer questions answered from your documentation."
     },
@@ -270,7 +270,7 @@
       "self_hostable": false,
       "pricing": "paid",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "AI SDR for cold email that researches each lead, then writes and sends a personal email.",
       "pick_when": "You want an agent to research leads and send cold email from unlimited mailboxes with warm-up."
     },
@@ -302,7 +302,7 @@
       "self_hostable": false,
       "pricing": "paid",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Analyzes connected marketing data, compares campaign results, and turns findings into charts and reports.",
       "pick_when": "You want to investigate a change in campaign spend or results across several connected ad and analytics sources."
     },
@@ -554,11 +554,11 @@
       "kind": "product",
       "category": "general-purpose",
       "open_source": true,
-      "license": null,
+      "license": "MIT",
       "self_hostable": true,
       "pricing": "freemium",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "A desktop agent team that turns project goals and files into research, briefings, and editable documents.",
       "pick_when": "You want a lead agent to coordinate specialists on a project and keep the workspace on your computer."
     },
@@ -718,7 +718,7 @@
       "self_hostable": false,
       "pricing": "freemium",
       "maintainer": false,
-      "health": "unchecked",
+      "health": "ok",
       "blurb": "Turns photos into network-specific social posts, schedules them after approval and reports how they performed.",
       "pick_when": "You want to send a product photo over WhatsApp, review the caption and schedule it in the same conversation."
     },

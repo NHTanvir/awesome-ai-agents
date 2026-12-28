@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**47 agents.** Links last checked on 2026-12-21.
+**47 agents.** Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -42,7 +42,7 @@ Agents that take a goal in plain language and work through many kinds of tasks.
 
 - [Manus](https://manus.im) - General agent that plans and runs long tasks in its own cloud computer. Pick it when you want to hand off a multi-step task and get files back. closed source, freemium.
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans and uses browser, code and file tools. Pick it when you want a Manus-style agent on your own machine. MIT, self-hostable, free.
-- [Orkas](https://orkas.ai/) - A desktop agent team that turns project goals and files into research, briefings, and editable documents. Pick it when you want a lead agent to coordinate specialists on a project and keep the workspace on your computer. open source, self-hostable, freemium.
+- [Orkas](https://orkas.ai/) - A desktop agent team that turns project goals and files into research, briefings, and editable documents. Pick it when you want a lead agent to coordinate specialists on a project and keep the workspace on your computer. MIT, self-hostable, freemium.
 
 ## Browser and Computer Use
 
@@ -56,7 +56,7 @@ Agents that drive a web browser or a desktop: click, type, read the screen.
 
 Agents that search, read many sources and write a cited report.
 
-- [Agon](https://github.com/AutoResearch-Factory/Agon) - Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments. Pick it when you want an autonomous research loop across multiple fields using reusable Claude Code prompts. open source, self-hostable, free.
+- [Agon](https://github.com/AutoResearch-Factory/Agon) - Runs omnidisciplinary research loops with 18 agent roles as a Claude Code plugin, from literature reading to experiments. Pick it when you want an autonomous research loop across multiple fields using reusable Claude Code prompts. MIT, self-hostable, free.
 - [GPT Researcher](https://gptr.dev) - Researches a question across many web sources and writes a cited report. Pick it when you want deep research reports you can self-host. Apache-2.0, self-hostable, free.
 
 ## Data and Analytics

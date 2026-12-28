@@ -1,41 +1,55 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "entries": {
     "11x": {
       "state": "ok"
     },
+    "60db": {
+      "state": "ok"
+    },
     "agent-development-kit": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T02:55:46Z",
+      "pushed_at": "2026-12-27T10:24:44Z",
       "state": "ok"
     },
     "agno": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T09:45:31Z",
+      "pushed_at": "2026-12-28T15:11:51Z",
+      "state": "ok"
+    },
+    "agon": {
+      "license": "MIT",
+      "pushed_at": "2026-10-06T19:57:29Z",
+      "state": "ok"
+    },
+    "autotouch-ai": {
       "state": "ok"
     },
     "browser-use": {
       "license": "MIT",
-      "pushed_at": "2026-12-16T19:51:26Z",
+      "pushed_at": "2026-12-28T11:26:04Z",
       "state": "ok"
     },
     "camel": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T07:48:24Z",
+      "pushed_at": "2026-12-21T12:47:53Z",
       "state": "ok"
     },
     "claude-agent-sdk": {
       "license": "MIT",
-      "pushed_at": "2026-12-18T21:18:43Z",
+      "pushed_at": "2026-12-24T04:39:45Z",
       "state": "ok"
     },
     "comet": {
       "state": "unknown",
       "note": "HTTP 403: no verdict"
     },
+    "communicate": {
+      "state": "ok"
+    },
     "crewai": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T09:23:08Z",
+      "pushed_at": "2026-12-28T10:31:17Z",
       "state": "ok"
     },
     "decagon": {
@@ -43,7 +57,7 @@
     },
     "dify": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-21T09:51:30Z",
+      "pushed_at": "2026-12-28T15:13:29Z",
       "state": "ok"
     },
     "dropzone-ai": {
@@ -52,9 +66,15 @@
     "fin": {
       "state": "ok"
     },
+    "firstsales": {
+      "state": "ok"
+    },
     "gpt-researcher": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-19T09:31:54Z",
+      "pushed_at": "2026-12-27T12:16:04Z",
+      "state": "ok"
+    },
+    "improvado-ai-agent": {
       "state": "ok"
     },
     "julius-ai": {
@@ -67,12 +87,12 @@
     },
     "langflow": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T02:11:17Z",
+      "pushed_at": "2026-12-28T15:53:04Z",
       "state": "ok"
     },
     "langgraph": {
       "license": "MIT",
-      "pushed_at": "2026-12-20T00:27:00Z",
+      "pushed_at": "2026-12-27T12:17:30Z",
       "state": "ok"
     },
     "letta": {
@@ -85,12 +105,12 @@
     },
     "livekit-agents": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T08:29:25Z",
+      "pushed_at": "2026-12-28T15:53:19Z",
       "state": "ok"
     },
     "llamaindex": {
       "license": "MIT",
-      "pushed_at": "2026-12-17T19:18:34Z",
+      "pushed_at": "2026-12-22T22:04:05Z",
       "state": "ok"
     },
     "manus": {
@@ -98,17 +118,17 @@
     },
     "mastra": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-21T09:56:58Z",
+      "pushed_at": "2026-12-28T15:48:45Z",
       "state": "ok"
     },
     "microsoft-agent-framework": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T05:27:35Z",
+      "pushed_at": "2026-12-27T14:35:39Z",
       "state": "ok"
     },
     "n8n": {
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-21T09:58:02Z",
+      "pushed_at": "2026-12-28T15:45:11Z",
       "state": "ok"
     },
     "nanobrowser": {
@@ -118,7 +138,7 @@
     },
     "openai-agents-sdk": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T08:58:39Z",
+      "pushed_at": "2026-12-28T07:02:36Z",
       "state": "ok"
     },
     "openmanus": {
@@ -126,19 +146,24 @@
       "pushed_at": "2026-11-02T08:38:21Z",
       "state": "ok"
     },
+    "orkas": {
+      "license": "MIT",
+      "pushed_at": "2026-12-28T06:02:04Z",
+      "state": "ok"
+    },
     "pentestgpt": {
       "license": "MIT",
-      "pushed_at": "2026-07-14T12:58:31Z",
+      "pushed_at": "2026-12-24T04:14:25Z",
       "state": "ok"
     },
     "pipecat": {
       "license": "BSD-2-Clause",
-      "pushed_at": "2026-12-21T08:05:16Z",
+      "pushed_at": "2026-12-28T15:14:26Z",
       "state": "ok"
     },
     "pydantic-ai": {
       "license": "MIT",
-      "pushed_at": "2026-12-21T09:54:37Z",
+      "pushed_at": "2026-12-28T15:53:25Z",
       "state": "ok"
     },
     "relevance-ai": {
@@ -149,7 +174,7 @@
     },
     "semantic-kernel": {
       "license": "MIT",
-      "pushed_at": "2026-12-18T19:39:13Z",
+      "pushed_at": "2026-12-25T14:45:01Z",
       "state": "ok"
     },
     "sierra": {
@@ -157,17 +182,20 @@
     },
     "skyvern": {
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-21T08:41:51Z",
+      "pushed_at": "2026-12-28T05:18:58Z",
       "state": "ok"
     },
     "smolagents": {
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-21T09:10:50Z",
+      "pushed_at": "2026-12-24T08:59:24Z",
+      "state": "ok"
+    },
+    "sofia": {
       "state": "ok"
     },
     "stagehand": {
       "license": "MIT",
-      "pushed_at": "2026-12-20T08:06:19Z",
+      "pushed_at": "2026-12-24T23:56:15Z",
       "state": "ok"
     },
     "vapi": {
