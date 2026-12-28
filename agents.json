@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-21",
-  "count": 46,
+  "count": 47,
   "agents": [
     {
       "slug": "11x",
@@ -705,6 +705,22 @@
       "health": "ok",
       "blurb": "Small library for agents that write and run Python code as their actions.",
       "pick_when": "You want a minimal code-acting agent that works with open models."
+    },
+    {
+      "slug": "sofia",
+      "name": "Sofia",
+      "url": "https://www.sofia-post.com/en",
+      "repo": null,
+      "kind": "product",
+      "category": "sales-and-marketing",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "freemium",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Turns photos into network-specific social posts, schedules them after approval and reports how they performed.",
+      "pick_when": "You want to send a product photo over WhatsApp, review the caption and schedule it in the same conversation."
     },
     {
       "slug": "stagehand",

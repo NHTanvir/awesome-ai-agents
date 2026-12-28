@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**46 agents.** Links last checked on 2026-12-21.
+**47 agents.** Links last checked on 2026-12-21.
 
 ## Contents
 
@@ -82,6 +82,7 @@ Agents that research prospects, write outreach and run campaigns.
 - [11x](https://www.11x.ai) - Digital workers for outbound sales prospecting and phone calls. Pick it when you want outbound sales work handled by an agent. closed source, paid.
 - [Autotouch AI](https://www.autotouch.ai) - AI sales agent and outbound automation platform that researches accounts, drafts sequences, and syncs CRM with human-in-the-loop approval. Pick it when you want AI sales agents to research prospects and draft outreach while keeping human approval before every message goes out. closed source, paid.
 - [FirstSales](https://firstsales.io) - AI SDR for cold email that researches each lead, then writes and sends a personal email. Pick it when you want an agent to research leads and send cold email from unlimited mailboxes with warm-up. closed source, paid.
+- [Sofia](https://www.sofia-post.com/en) - Turns photos into network-specific social posts, schedules them after approval and reports how they performed. Pick it when you want to send a product photo over WhatsApp, review the caption and schedule it in the same conversation. closed source, freemium.
 
 ## Security
 
