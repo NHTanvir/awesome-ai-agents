@@ -1,10 +1,10 @@
 name = "Lille"
-url = "https://bitcoin-or-nothing.pages.dev/invite"
+url = "https://github.com/Townsvilledh/free-agent"
 repo = "https://github.com/Townsvilledh/free-agent"
 kind = "product"
 category = "personal-productivity"
 blurb = "Free open-source Android agent with persistent chats, visible-browser tasks and a capped companion wallet."
-pick_when = "You want an autonomous agent on your Android phone with no API key to buy and hard wallet caps."
+pick_when = "You want an autonomous agent on your Android phone with no API key to buy and hard wallet caps, and you have or will create a Fluid crypto wallet to sign in with your Fluid username via WalletConnect."
 pricing = "free"
 open_source = true
 self_hostable = false
