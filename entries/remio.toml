@@ -1,0 +1,9 @@
+name = "remio"
+url = "https://www.remio.ai/"
+kind = "product"
+category = "general-purpose"
+blurb = "Desktop AI agent that uses files, meetings, and connected sources to create editable documents, spreadsheets, and presentations."
+pick_when = "You want an agent to research across your existing work and produce editable Office files."
+pricing = "freemium"
+open_source = false
+self_hostable = false
