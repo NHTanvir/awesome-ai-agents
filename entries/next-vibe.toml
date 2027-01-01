@@ -1,0 +1,11 @@
+name = "next-vibe"
+url = "https://github.com/techfreaque/next-vibe"
+repo = "https://github.com/techfreaque/next-vibe"
+kind = "framework"
+category = "general-purpose"
+blurb = "TypeScript framework with an agent loop that calls your app's endpoints as tools and starts background sub-agents."
+pick_when = "You want a web app whose agents, CLI and MCP server all use the same typed endpoints."
+pricing = "free"
+open_source = true
+self_hostable = true
+maintainer = true
