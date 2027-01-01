@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 48,
+  "count": 50,
   "agents": [
     {
       "slug": "11x",
@@ -387,6 +387,22 @@
       "pick_when": "Your agent must remember users across many sessions."
     },
     {
+      "slug": "lille",
+      "name": "Lille",
+      "url": "https://github.com/Townsvilledh/free-agent",
+      "repo": "https://github.com/Townsvilledh/free-agent",
+      "kind": "product",
+      "category": "personal-productivity",
+      "open_source": true,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "free",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Free open-source Android agent with persistent chats, visible-browser tasks and a capped companion wallet.",
+      "pick_when": "You want an autonomous agent on your Android phone with no API key to buy and hard wallet caps, and you have or will create a Fluid crypto wallet to sign in with your Fluid username via WalletConnect."
+    },
+    {
       "slug": "lindy",
       "name": "Lindy",
       "url": "https://www.lindy.ai",
@@ -641,6 +657,22 @@
       "health": "ok",
       "blurb": "No-code platform for building teams of AI agents for sales and operations.",
       "pick_when": "You want business agents without writing code."
+    },
+    {
+      "slug": "remio",
+      "name": "remio",
+      "url": "https://www.remio.ai/",
+      "repo": null,
+      "kind": "product",
+      "category": "general-purpose",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "freemium",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Desktop AI agent that uses files, meetings, and connected sources to create editable documents, spreadsheets, and presentations.",
+      "pick_when": "You want an agent to research across your existing work and produce editable Office files."
     },
     {
       "slug": "retell-ai",

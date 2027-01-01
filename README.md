@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**48 agents.** Links last checked on 2026-12-28.
+**50 agents.** Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -44,6 +44,7 @@ Agents that take a goal in plain language and work through many kinds of tasks.
 - [Octuo](https://tutuo.ai/en/octuo/) - Coordinator that runs Claude Code, Codex and other agents you already use from one place, especially for long tasks. Pick it when you want one entry point to delegate work across multiple agent products and accounts and follow up until it is done. closed source, paid.
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans and uses browser, code and file tools. Pick it when you want a Manus-style agent on your own machine. MIT, self-hostable, free.
 - [Orkas](https://orkas.ai/) - A desktop agent team that turns project goals and files into research, briefings, and editable documents. Pick it when you want a lead agent to coordinate specialists on a project and keep the workspace on your computer. MIT, self-hostable, freemium.
+- [remio](https://www.remio.ai/) - Desktop AI agent that uses files, meetings, and connected sources to create editable documents, spreadsheets, and presentations. Pick it when you want an agent to research across your existing work and produce editable Office files. closed source, freemium.
 
 ## Browser and Computer Use
 
@@ -97,6 +98,7 @@ Agents that triage alerts, investigate incidents or test systems.
 Agents that handle email, calendars, notes and errands for one person.
 
 - [Khoj](https://khoj.dev) - Personal research assistant over your notes and the web, with scheduled tasks. Pick it when you want a self-hosted assistant for your own documents. AGPL-3.0, self-hostable, freemium.
+- [Lille](https://github.com/Townsvilledh/free-agent) - Free open-source Android agent with persistent chats, visible-browser tasks and a capped companion wallet. Pick it when you want an autonomous agent on your Android phone with no API key to buy and hard wallet caps, and you have or will create a Fluid crypto wallet to sign in with your Fluid username via WalletConnect. open source, free.
 - [Lindy](https://www.lindy.ai) - Assistant agents that handle email, meetings and scheduling. Pick it when you want an agent to triage your inbox and calendar. closed source, freemium.
 
 ## Frameworks
