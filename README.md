@@ -18,7 +18,7 @@ open_source = false
 self_hostable = false
 ```
 
-**47 agents.** Links last checked on 2026-12-28.
+**48 agents.** Links last checked on 2026-12-28.
 
 ## Contents
 
@@ -41,6 +41,7 @@ self_hostable = false
 Agents that take a goal in plain language and work through many kinds of tasks.
 
 - [Manus](https://manus.im) - General agent that plans and runs long tasks in its own cloud computer. Pick it when you want to hand off a multi-step task and get files back. closed source, freemium.
+- [Octuo](https://tutuo.ai/en/octuo/) - Coordinator that runs Claude Code, Codex and other agents you already use from one place, especially for long tasks. Pick it when you want one entry point to delegate work across multiple agent products and accounts and follow up until it is done. closed source, paid.
 - [OpenManus](https://github.com/FoundationAgents/OpenManus) - Open-source general agent that plans and uses browser, code and file tools. Pick it when you want a Manus-style agent on your own machine. MIT, self-hostable, free.
 - [Orkas](https://orkas.ai/) - A desktop agent team that turns project goals and files into research, briefings, and editable documents. Pick it when you want a lead agent to coordinate specialists on a project and keep the workspace on your computer. MIT, self-hostable, freemium.
 

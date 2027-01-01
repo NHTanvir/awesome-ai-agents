@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 47,
+  "count": 48,
   "agents": [
     {
       "slug": "11x",
@@ -513,6 +513,22 @@
       "health": "ok",
       "blurb": "Chrome extension that runs multi-agent web tasks with your own model keys.",
       "pick_when": "You want a browser agent inside your own Chrome profile."
+    },
+    {
+      "slug": "octuo",
+      "name": "Octuo",
+      "url": "https://tutuo.ai/en/octuo/",
+      "repo": null,
+      "kind": "product",
+      "category": "general-purpose",
+      "open_source": false,
+      "license": null,
+      "self_hostable": false,
+      "pricing": "paid",
+      "maintainer": false,
+      "health": "unchecked",
+      "blurb": "Coordinator that runs Claude Code, Codex and other agents you already use from one place, especially for long tasks.",
+      "pick_when": "You want one entry point to delegate work across multiple agent products and accounts and follow up until it is done."
     },
     {
       "slug": "openai-agents-sdk",
