@@ -1,0 +1,9 @@
+name = "Octuo"
+url = "https://tutuo.ai/en/octuo/"
+kind = "product"
+category = "general-purpose"
+blurb = "Coordinator that runs Claude Code, Codex and other agents you already use from one place, especially for long tasks."
+pick_when = "You want one entry point to delegate work across multiple agent products and accounts and follow up until it is done."
+pricing = "paid"
+open_source = false
+self_hostable = false
