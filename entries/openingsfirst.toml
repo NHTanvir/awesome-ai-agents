@@ -1,0 +1,9 @@
+name = "OpeningsFirst"
+url = "https://openingsfirst.com"
+kind = "product"
+category = "personal-productivity"
+blurb = "Job search agent in ChatGPT and Claude that reads company career pages daily and prepares the application for a job you pick."
+pick_when = "You want new jobs found on employers' own sites, and a tailored résumé and answers to review before you submit."
+pricing = "freemium"
+open_source = false
+self_hostable = false
