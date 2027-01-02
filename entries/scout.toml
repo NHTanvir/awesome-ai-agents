@@ -1,0 +1,9 @@
+name = "SCOUT"
+url = "https://scout.renlab.ai"
+kind = "product"
+category = "research"
+blurb = "Multi-persona AI buyer research agent that interviews and stress-tests SaaS pricing pages, landing copy, and positioning."
+pick_when = "You want adversarial North American buyer personas to surface pricing and copy objections before launch."
+pricing = "freemium"
+open_source = false
+self_hostable = false
